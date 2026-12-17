@@ -58,7 +58,6 @@ cat teste.txt
 
 
 
-
 ## Resultados Obtidos
 
 Após a execução do `encrypter.py`, o arquivo original `teste.txt` foi removido e substituído por `teste.txt.ransomwaretroll`, exibindo caracteres ilegíveis no terminal. Em seguida, a execução do `decrypter.py` reverteu a cifra e restaurou o arquivo original intacto (resultados na pasta "images")
